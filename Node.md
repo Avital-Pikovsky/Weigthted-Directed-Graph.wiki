@@ -1,5 +1,6 @@
 This class implements the interface node_data, and represent a node with a key.
 
+
 Parameters:
 
 1.Int key - the id of the node.
@@ -19,6 +20,7 @@ Constructors:
 2.Full constructor - constructor that gets all the parameters as arguments and create a node by them.
 
 3.Copy constructor - gets a node as an arguments and create a copied version of this node.
+
 
 We wanted a data structure that will allow us to perform acts on the graph at O(1), so a hasp map was the ideal option, because each node has a unique key.
 The hash map contains all the edges that goes out from a specific node as values and the keys are the destination node's key.
