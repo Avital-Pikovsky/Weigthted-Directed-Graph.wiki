@@ -25,4 +25,4 @@ graph g - the algorithems will perform on this graph.
 
 9.TSP - a method that gets a list of node_data representing some nodes from the graph, and finds the shortest route that visits all this list nodes.
 
-10.Copy: a method that creates a copied version of this graph_algo.
+10.Copy - a method that creates a copied version of this graph_algo.
