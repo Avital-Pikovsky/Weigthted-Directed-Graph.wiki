@@ -18,6 +18,7 @@ graph g - the algorithems will perform on this graph.
 5.isConnect - a method that checks if the graph is connected, meaning that from every node there is a way to all the other nodes.
 
 6.shortestPathDist - a method that calculate the shortest path from given source point to given destination point, in form of the lowest total weight.
+This function's algorithm is base on the [Dijkastra algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm).
 
 7.STPD - a private method that use recursion to move on the whole graph, and check all the routes between the nodes. Used a side function for the shortest path methods.
 
