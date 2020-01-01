@@ -31,3 +31,4 @@ This class contains methods that can paint a graph to the screen, using StdDraw 
 8.Get dgraph: return this Graph_GUI graph.
 
 
+![fox](https://user-images.githubusercontent.com/57085913/71643325-10c6dd80-2cc1-11ea-8077-320ff3f6bfe4.png)
