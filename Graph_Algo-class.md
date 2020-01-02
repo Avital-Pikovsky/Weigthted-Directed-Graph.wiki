@@ -4,6 +4,11 @@ This class implemets graph_algorithms. Contains a set of algorithems and methods
 
 graph g - the algorithems will perform on this graph. 
 
+### Constructors:
+1.Default constructor: creates a default Graph_Algo object.
+
+2.Constructor(graph): constructor that gets a graph as an argument and creating a new Graph_Algo with this graph.
+
 
 ### Functions:
 
