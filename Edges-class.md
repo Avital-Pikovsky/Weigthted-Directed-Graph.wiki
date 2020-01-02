@@ -23,3 +23,4 @@ This class represent an edge between two nodes with a specific direction.
 ### Getters&Setters
 
 Simple getters and setters for the parameters.
+![edge](https://user-images.githubusercontent.com/57085913/71680975-3375f680-2d94-11ea-8478-09216d2ac44e.png)
