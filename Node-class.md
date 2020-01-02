@@ -14,8 +14,6 @@ This class implements the interface node_data, and represent a node with a key.
 
 5.String info - temporal data string, used in specific algorithms to store dynamic info.
 
-![WhatsApp Image 2020-01-02 at 19 27 51](https://user-images.githubusercontent.com/57085913/71681814-67eab200-2d96-11ea-98c1-fba4bfd95cda.jpeg)
-
 
 ### Constructors:
 
@@ -35,3 +33,5 @@ The hash map contains all the edges that goes out from a specific node as values
 
 ### Getters&Setters
 Simple getters and setters for the parameters.
+
+![WhatsApp Image 2020-01-02 at 19 27 51](https://user-images.githubusercontent.com/57085913/71681814-67eab200-2d96-11ea-98c1-fba4bfd95cda.jpeg)
