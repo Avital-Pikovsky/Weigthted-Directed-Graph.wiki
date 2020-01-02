@@ -1,4 +1,4 @@
-Our project represent a 5 main classes: Node, Edge, DGraph, Graph_Algo, Graph_GUI.
+Our project represent a 5 main classes: Node, Edge, DGraph, Graph_Algo, and Graph_GUI.
 
 This repository main purpose is to creates a directional graphs with nodes and edges, perform some algorithms on them and paints them on the screen with basic UI.
 
